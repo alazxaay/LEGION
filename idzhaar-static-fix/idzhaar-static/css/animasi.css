@@ -1,0 +1,24 @@
+@keyframes naik{from{opacity:0;transform:translateY(24px)}}
+@keyframes geser{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.masuk-anim{animation:naik .6s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0)*80ms)}
+.hero-gambar{animation:geser 4s ease-in-out infinite}
+.kartu-laptop{transition:transform .25s,box-shadow .25s}.kartu-laptop:hover{transform:translateY(-6px);box-shadow:0 14px 30px #0003}
+.tombol{transition:transform .15s}.tombol:active{transform:scale(.94)}
+#toast{position:fixed;bottom:20px;left:50%;translate:-50% 150px;background:#1d4ed8;color:#fff;padding:12px 20px;border-radius:10px;transition:translate .35s;z-index:99}
+#toast.tampil{translate:-50% 0}
+.input{max-width:100%}.tabel-bungkus{overflow-x:auto}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{header,footer,aside,#toast,#isi>button{display:none!important}}
+#isi>.kartu,#isi>form.kartu{margin-bottom:var(--ruang-4)}#kirim{display:grid;gap:var(--ruang-3)}#kirim .tombol{justify-self:start}.balas{display:grid;gap:var(--ruang-2);margin-top:var(--ruang-3)}.balas .tombol{justify-self:start}
+#isi>h1{margin-bottom:var(--ruang-4)}
+/* latar toko: ganti assets/toko.jpg dengan foto sendiri kalau mau */
+.publik .hero{background:linear-gradient(90deg,rgba(247,248,252,.96) 30%,rgba(247,248,252,.45)),url(../assets/toko.jpg) center/cover}
+.masuk-sisi{background:linear-gradient(rgba(230,235,253,.96) 40%,rgba(230,235,253,.35)),url(../assets/toko.jpg) center/cover}
+.shell .utama{background:linear-gradient(rgba(247,248,252,.8),rgba(247,248,252,.8)),url(../assets/toko.jpg) center/cover fixed}.shell .kepala-halaman,.shell #isi>h1{background:rgba(255,255,255,.92);padding:var(--ruang-3) var(--ruang-4);border-radius:12px}
+.hero-gambar{background:none!important;padding:0!important}.hero-gambar img,.masuk-gambar img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 14px 30px #0003}
+@keyframes tumbuh{from{width:0}}
+.batang{height:10px;border-radius:6px;background:#1d4ed8;animation:tumbuh .8s ease;margin-bottom:12px}
+#mutasi{display:grid;gap:var(--ruang-3)}#mutasi .tombol{justify-self:start}
+#isi>.grid-stat,#isi>.chips{margin-bottom:var(--ruang-4)}
+.utama,.utama-isi{min-width:0}
+@media(max-width:600px){.stat-nilai{font-size:1.25rem;white-space:nowrap}}
