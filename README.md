@@ -3,9 +3,9 @@
 > AXIS 2026 | Frontend Development Competition | GALAKSI 2026
 
 **Kategori:** A  
-**Tim:** [Nama Tim]  
-**Perguruan Tinggi:** [Nama Perguruan Tinggi]  
-**Status proyek:** Dalam pengembangan
+**Tim:** Codevibes  
+**Perguruan Tinggi:** Universitas Islam Negeri Sultan Syarif Kasim Riau  
+**Status proyek:** Siap dinilai
 
 ## 1. Ringkasan Proyek
 Toko laptop kecil yang mencatat stok dan penjualan secara terpisah rawan salah hitung dan sulit melacak garansi. LEGION_laptop menyatukan katalog, pemesanan, stok, laporan penjualan, dan komplain garansi dalam satu web untuk admin toko dan pelanggan.
@@ -46,17 +46,18 @@ Diuji otomatis di Chromium (1366px dan 360px).
 ## 8. Tautan Karya
 - **Website:** https://alazxaay.github.io/LEGION/
 - **Repository:** https://github.com/alazxaay/LEGION
-- **Video demo (maks. 3 menit):** [https://...]
+- **Video demo (maks. 3 menit):** https://youtu.be/lLtD5D4Ru_U
 - **Dokumen ringkasan PDF:** docs/Ringkasan-Karya.pdf
 
 ## 9. Akun Demonstrasi
 Kredensial dikirim melalui formulir pengumpulan resmi.
 
 ## 10. Tim Pengembang
-[Nama anggota yang setuju dicantumkan]
+- Muhammad Alfiansyah (Ketua)
+- Marsela Nur Zahrani Adma
 
 ## 11. Lisensi dan Atribusi
-- Lisensi karya: [pilih, mis. MIT]
+- Lisensi karya: MIT (berlaku untuk kode, tidak untuk foto)
 - Font Inter dan Space Grotesk (SIL OFL), Google Fonts
 - Ikon SVG: Lucide (ISC)
-- Foto: [sumber dan lisensi foto di assets/ dan js/data.js]
+- Foto: diambil dari internet sebagai ilustrasi; sumber asli dan lisensinya belum tercatat
