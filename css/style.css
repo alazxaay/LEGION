@@ -703,3 +703,5 @@ dialog.dialog::backdrop { background: rgb(8 12 24 / 0.55); }
 .faq summary::after { content: "+"; flex: none; font-size: var(--ukuran-xl); color: var(--color-primer-lembut-teks); line-height: 1; }
 .faq details[open] summary::after { content: "\2212"; }
 .faq details p { padding: 0 0 var(--ruang-4); color: var(--color-teks-2); }
+
+@media (max-width:400px){.publik .nav-aksi .tombol{display:none}}
